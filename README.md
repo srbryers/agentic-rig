@@ -140,4 +140,4 @@ Browse all available skills at [skills.sh](https://skills.sh).
 
 ## License
 
-MIT
+Apache-2.0
